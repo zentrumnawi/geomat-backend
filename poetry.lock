@@ -2145,4 +2145,4 @@ testing = ["coverage (>=5.0.3)", "zope.event", "zope.testing"]
 [metadata]
 lock-version = "2.0"
 python-versions = "^3.8"
-content-hash = "5bab0e6ac75c0893fd1358e40e616149e46e3ec012df1a155f30dfc640c9ebe5"
+content-hash = "cce2805bdb273e7949de709387626833c2103eb6e1933831d6284acbaaccd40d"
