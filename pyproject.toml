@@ -13,7 +13,7 @@ django-environ = "*"
 gevent = "*"
 whitenoise = "*"
 raven = "*"
-solid-backend = {version = "^0.3.0", allow-prereleases = true}
+solid-backend = { git = "https://github.com/zentrumnawi/solid-backend", rev = "c0c3ee4"}
 djangorestframework = "*"
 drf_yasg = "^1.17.1"
 django-cors-headers = "^3.4.0"
