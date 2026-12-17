@@ -6,7 +6,7 @@ from django.db.models import DecimalField
 from django.forms import MultipleChoiceField
 from solid_backend.content.models import SolidBaseProfile
 from solid_backend.utils.drf_spectacular_extensions import MDTextField
-from django.utils.translation import ugettext_lazy as _
+from django.utils.translation import gettext_lazy as _
 
 from geomat_content.models import MineralType
 
