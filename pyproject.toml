@@ -7,7 +7,7 @@ authors = []
 [tool.poetry.dependencies]
 python = "^3.8"
 psycopg2-binary = "^2.8.5"
-django = ">=3.2.1"
+django = "^4.2"
 gunicorn = "*"
 django-environ = "*"
 gevent = "*"
