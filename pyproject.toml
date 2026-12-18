@@ -41,6 +41,7 @@ pytest-cov = "^2.8.1"
 [tool.poetry.group.dev.dependencies]
 flake8 = "^4.0.1"
 black = "22.3.0"
+django-extensions = "^3.2.3"
 
 [tool.black]
 exclude = '''
