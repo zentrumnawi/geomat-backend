@@ -16,12 +16,12 @@ raven = "*"
 solid-backend = { git = "https://github.com/zentrumnawi/solid-backend", rev = "c0c3ee4"}
 djangorestframework = "*"
 drf_yasg = "^1.17.1"
-django-cors-headers = "^3.4.0"
+django-cors-headers = "^4.4.0"
 django-mptt = ">=0.11.0"
 django-cleanup = "*"
-drf-spectacular = "^0.26.2"
-django-anymail = "^8.4"
-sentry-sdk = "^1.39.2"
+drf-spectacular = "^0.30.0"
+django-anymail = "^14.0"
+sentry-sdk = "^3.1.0"
 
 
 [tool.poetry.dev-dependencies]
