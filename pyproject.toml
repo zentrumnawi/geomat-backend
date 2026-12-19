@@ -25,13 +25,10 @@ sentry-sdk = "^3.1.0"
 
 
 [tool.poetry.dev-dependencies]
-django-debug-toolbar = "^2.2"
 ipdb = "^0.13.2"
-coverage = "^5.0.4"
-django-coverage-plugin = "^1.8.0"
 
 [tool.poetry.group.dev.dependencies]
-flake8 = "^4.0.1"
+flake8 = "^5.0.4"
 black = "22.3.0"
 django-extensions = "^3.2.3"
 werkzeug = "^2.0.3"
@@ -40,6 +37,9 @@ pytest-django = "^4.11.0"
 pytest-isort = "^4.0.0"
 pytest-sugar = "^1.1.1"
 pytest-cov = "^5.0.0"
+django-debug-toolbar = "^4.4.0"
+django-coverage-plugin = "^3.1.0"
+coverage = "^7.6.0"
 
 [tool.black]
 exclude = '''
