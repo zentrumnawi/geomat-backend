@@ -7,13 +7,13 @@ authors = []
 [tool.poetry.dependencies]
 python = "^3.10"
 psycopg2-binary = "^2.8.5"
-django = "^4.2"
+django = ">=4.2"
 gunicorn = "*"
 django-environ = "*"
 gevent = "*"
 whitenoise = "*"
 raven = "*"
-solid-backend = { git = "https://github.com/zentrumnawi/solid-backend", rev = "c0c3ee4"}
+solid-backend = { git = "https://github.com/zentrumnawi/solid-backend", rev = "7694734"}
 djangorestframework = "*"
 drf_yasg = "^1.17.1"
 django-cors-headers = "^4.4.0"
@@ -30,7 +30,7 @@ ipdb = "^0.13.2"
 [tool.poetry.group.dev.dependencies]
 flake8 = "^5.0.4"
 black = "22.3.0"
-django-extensions = "^3.2.3"
+django-extensions = "^4.0"
 werkzeug = "^2.0.3"
 pytest = "^8.0.0"
 pytest-django = "^4.11.0"
