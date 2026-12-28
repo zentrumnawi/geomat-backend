@@ -50,5 +50,5 @@ exclude = '''
 '''
 [build-system]
 # Should be the same as `$POETRY_VERSION`:
-requires = ["poetry>=1.0.5"]
+requires = ["poetry>=1.8.0"]
 
