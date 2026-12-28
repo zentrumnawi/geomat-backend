@@ -5,7 +5,7 @@ description = ""
 authors = []
 
 [tool.poetry.dependencies]
-python = "^3.10"
+python = "^3.12"
 psycopg2-binary = "^2.8.5"
 django = "^5.2"
 gunicorn = "*"
@@ -29,7 +29,7 @@ ipdb = "^0.13.2"
 
 [tool.poetry.group.dev.dependencies]
 flake8 = "^5.0.4"
-black = "22.3.0"
+black = "^26.5.0"
 django-extensions = "^4.0"
 werkzeug = "^2.0.3"
 pytest = "^8.0.0"
