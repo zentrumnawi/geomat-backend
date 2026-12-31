@@ -50,10 +50,6 @@ STATICFILES_STORAGE = "whitenoise.storage.CompressedManifestStaticFilesStorage"
 # ALLOWED HOSTS
 ALLOWED_HOSTS = env.list("DJANGO_ALLOWED_HOSTS")
 
-# Raven Sentry client
-# See https://docs.getsentry.com/hosted/clients/python/integrations/django/
-INSTALLED_APPS += ("raven.contrib.django.raven_compat",)
-
 # APPS
 INSTALLED_APPS += ("gunicorn",)
 
@@ -68,9 +64,6 @@ sentry_sdk.init(
     dsn=SENTRY_DSN, integrations=[DjangoIntegration()], send_default_pii=True
 )
 
-SENTRY_CLIENT = env(
-    "DJANGO_SENTRY_CLIENT", default="raven.contrib.django.raven_compat.DjangoClient"
-)
 # ADMIN URL
 ADMIN_URL = env("DJANGO_ADMIN_URL")
 
